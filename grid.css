@@ -8,8 +8,8 @@
     padding: 20px;
     grid-template-areas:
         "head-brand head-global head-tools"
-        "hero-feature hero-CTA ad"
-        "main-feature main-listing sidebar"
+        "main-feature main-feature main-feature"
+        "main-listing main-listing sidebar"
         "foot foot foot";
     }
 
@@ -32,68 +32,48 @@
     box-sizing: border-box;
     line-height: 1.2;
     margin: 8px 0;
-    background-color: white;
-    color: rgb(0, 0, 0);
+    background-color: rgb(70, 78, 56);
+    color: rgb(232, 160, 72);
+    text-align: center;
 }
 .box02 p {margin: 4px 0;}
 .box03{grid-area: head-tools;}
-.box04{grid-area: hero-feature;}
-.box04 h2 {
-    background-color: transparent !important;
-}
-.box05{grid-area: hero-CTA;}
-.box05 .container {display: flex; flex-direction: row; gap: 10px; justify-content: space-between;}
-.box05 h2 {text-align: center;}
-.box06{grid-area: ad;}
-.box07{grid-area: main-feature;}
-.box08{grid-area: main-listing;}
-.box09{grid-area: sidebar;}
-.box10{grid-area: foot;}
+.box04{grid-area: main-feature;}
+.box05{grid-area: main-listing;}
+.box06{grid-area: sidebar;}
+.box07{grid-area: foot;}
 
 @media (max-width: 575px){
 .gridcontainer {
-    display:grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto auto auto auto auto auto auto;
-    gap: 15px;
+    grid-template-rows: auto auto auto auto auto auto;
     grid-template-areas:
         "head-brand head-brand"
         "head-global head-tools"
-        "hero-CTA hero-CTA"
         "main-feature main-feature"
         "main-listing main-listing"
-        "ad ad"
+        "sidebar sidebar"
         "foot foot";
-
-    .box04, .box09 {
-        display: none;
-    }
-
-    .box02 h2,
-    .box02 h3,
-    .box02 h3 a {
-        font-size: 15px !important;
-    }
-
-    .box02 p
-    {
-        font-size: 13px !important;
-    }
-
-    }    
+}
+.box02 h2,
+.box02 h3,
+.box02 h3 a {
+    font-size: 15px !important;
+}
+.box02 p {
+    font-size: 13px !important;
+}
 }
 @media screen and (min-width: 576px) and (max-width: 991px) {
 .gridcontainer {
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: auto auto auto auto auto auto auto;
+    grid-template-rows: auto auto auto auto auto;
     grid-template-areas:
     "head-brand head-global head-tools"
-    "hero-feature hero-feature hero-feature"
-    "hero-CTA hero-CTA hero-CTA"
-    "main-feature main-feature ad"
+    "main-feature main-feature main-feature"
     "main-listing main-listing main-listing"
     "sidebar sidebar sidebar"
-    "foot foot foot"
+    "foot foot foot";
         }
 }
 
@@ -103,21 +83,143 @@
     grid-template-rows: auto auto auto auto;
     grid-template-areas:
     "head-brand head-global head-tools"
-    "hero-feature hero-CTA ad"
-    "main-feature main-listing sidebar"
+    "main-feature main-feature main-feature"
+    "main-listing main-listing sidebar"
     "foot foot foot"
         }
 }
 
 .gridbox {
     min-height: 200px;
-    background-color: rgb(221, 231, 232);
-    color: rgb(82, 9, 102);
+    background-color: rgb(46, 52, 38);
+    color: rgb(240, 232, 214);
     font-size: 22px;
-
     display: block;
     text-align: left;
     box-sizing: border-box;
     padding: 15px;
     min-width: 0;
 }
+
+.gridbox h1,
+.gridbox h2,
+.gridbox h3 {
+    color: rgb(232, 160, 72);
+}
+
+.gridbox p,
+.gridbox li {
+    color: rgb(240, 232, 214);
+}
+
+.gridbox .poem-p,
+.gridbox .subtitle {
+    color: rgb(214, 170, 90);
+}
+
+.gridbox a {
+    color: rgb(240, 140, 90);
+}
+
+.gridbox a:hover {
+    color: rgb(255, 190, 120);
+}
+.box02 p {
+    text-align: center;
+}
+
+.gridbox .source {
+    font-size: 15px;
+    font-style: italic;
+    color: rgb(240, 232, 214);
+    text-align: right;
+    margin-top: 12px;
+}
+
+.gridbox .source a {
+    font-size: inherit;
+    color: rgb(214, 170, 90);
+}
+
+.box05 h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.gridbox .poem {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    column-gap: 80px;
+    row-gap: 25px;
+    margin: 0;
+}
+
+.gridbox .poem p {
+    text-align: left;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.box05 .source {
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+@media screen and (max-width: 991px) {
+    .gridbox .poem {
+        grid-template-columns: auto;
+    }
+}
+
+.box06 audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.game {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: linear-gradient(rgb(70, 78, 56), rgb(46, 52, 38));
+    border-radius: 8px;
+}
+
+.road {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 18%;
+    height: 90%;
+    background: rgb(139, 90, 43);
+    transform-origin: bottom center;
+    cursor: pointer;
+}
+
+.left-road  { transform: translateX(-50%) rotate(-25deg); }
+.right-road { transform: translateX(-50%) rotate(25deg); }
+
+.road span {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+    color: rgb(240, 232, 214);
+    font-size: 0.8em;
+}
+
+#traveler {
+    position: absolute;
+    bottom: 2%;
+    left: 50%;
+    translate: -50% 0;
+    font-size: 2em;
+    transition: transform 1s ease-in-out;
+}
+
+.walk-left  { transform: translate(-150%, -250%); }
+.walk-right { transform: translate(150%, -250%); }
