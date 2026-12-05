@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="week5_style.css">
     <link rel="stylesheet" href="flex.css">
     <link rel="stylesheet" href="grid.css">
-    <script src="js_script.js" defer></script>  
+    <script src="JavaScript/js_script.js" defer></script>  
 </head>
 <body>
 <main>
@@ -46,20 +46,39 @@
     <p class="source">Source: <a href="https://en.wikipedia.org/wiki/Robert_Frost" target="_blank">Wikipedia</a></p>
 </div>
 <div class="gridbox box04">
-        <section id="The_Road_Not_Taken">
+    <section id="road-less-traveled">
         <h2>The Road Less Traveled By</h2>
-        <div>
-        <p>My Interpretation of the FizzBuzz Game</p>
-            <div class="game">
-                <div id="number">1</div>
-                <div class="road left-road"><span>The road less traveled</span></div>
-                <div class="road right-road"><span>The road more traveled</span></div>
-                <div id="traveler">🚶</div>
-            </div>
-            <p id="status">Score: 0</p>
-            </div>
-            </section>
+        <p>My interpretation of the FizzBuzz generator</p>
+
+            <div class="controls">
+            <label>Start <input type="number" id="start" value="1"></label>
+            <label>End <input type="number" id="end" value="100"></label>
+            <label>Fizz <input type="number" id="fizz" value="3"></label>
+            <label>Buzz <input type="number" id="buzz" value="5"></label>
+            <button id="generate">Generate</button>
+            <button id="clear">Clear</button>
         </div>
+
+        <p id="message"></p>
+
+        <div id="fizzbuzz-container"></div>
+        <h3>The road less travelled by</h3>
+        <p>Choose the right road for each number. There is no going back.</p>
+
+        <div class="game">
+            <div id="number">?</div>
+            <div class="road left-road"><span id="left-label">The road less travelled</span></div>
+            <div class="road right-road"><span id="right-label">The road more travelled</span></div>
+            <div id="traveler">🚶</div>
+        </div>
+
+        <p id="status">Lives: 3 · Score: 0</p>
+        <div class="controls">
+            <button id="start-game">Start walking</button>
+        </div>
+
+    </section>
+</div>
 <div class="gridbox box05"> <section id="Full-poem">      <h2>The Road Not Taken</h2>
                 <blockquote class="poem">
 <p>
