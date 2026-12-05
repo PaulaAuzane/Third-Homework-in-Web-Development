@@ -46,22 +46,15 @@
 @media (max-width: 575px){
 .gridcontainer {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto auto auto auto auto auto;
+    grid-template-rows: auto auto auto auto auto auto auto;
     grid-template-areas:
         "head-brand head-brand"
-        "head-global head-tools"
+        "head-global head-global"
+        "head-tools head-tools"
         "main-feature main-feature"
         "main-listing main-listing"
         "sidebar sidebar"
         "foot foot";
-}
-.box02 h2,
-.box02 h3,
-.box02 h3 a {
-    font-size: 15px !important;
-}
-.box02 p {
-    font-size: 13px !important;
 }
 }
 @media screen and (min-width: 576px) and (max-width: 991px) {
